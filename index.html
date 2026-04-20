@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="[YOUR_NAME] — [YOUR_TITLE] at [YOUR_INSTITUTION]. Research interests: …" />
+  <meta name="color-scheme" content="light dark" />
+  <title>[YOUR_NAME] — [YOUR_TITLE]</title>
+
+  <!-- Open Graph / Social preview (customize placeholders) -->
+  <meta property="og:title" content="[YOUR_NAME] — [YOUR_TITLE]" />
+  <meta property="og:description" content="[YOUR_BIO]" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta property="og:url" content="https://[your-github-username].github.io/[your-repo-name]/" />
+
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!--
+    Customize these placeholders everywhere you see them:
+    [YOUR_NAME], [YOUR_TITLE], [YOUR_INSTITUTION], [YOUR_BIO],
+    [YOUR_EMAIL], [YOUR_LINKEDIN], [YOUR_GITHUB], [YOUR_GOOGLE_SCHOLAR],
+    [YOUR_ORCID], [YOUR_CV_FILE], [YOUR_PROFILE_PHOTO]
+
+    Notes:
+    - Place your portrait at assets/profile.jpg (or adjust src below).
+    - Place your CV at assets/cv.pdf (or set href to assets/[YOUR_CV_FILE]).
+  -->
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="site-brand" href="#top" aria-label="Home">
+        <span class="brand-name">[YOUR_NAME]</span>
+        <span class="brand-title">[YOUR_TITLE]</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero / Intro -->
+    <section id="top" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-name">[YOUR_NAME]</h1>
+          <p class="hero-role">[YOUR_TITLE], <span class="muted">[YOUR_INSTITUTION]</span></p>
+          <p class="hero-bio">[YOUR_BIO]</p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="assets/cv.pdf" target="_blank" rel="noopener">View CV</a>
+            <a class="btn" href="mailto:[YOUR_EMAIL]">Email</a>
+            <a class="btn" href="[YOUR_LINKEDIN]" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="[YOUR_GITHUB]" target="_blank" rel="noopener">GitHub</a>
+          </div>
+
+          <ul class="meta-links" aria-label="Profiles">
+            <li><a href="[YOUR_GOOGLE_SCHOLAR]" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="[YOUR_ORCID]" target="_blank" rel="noopener">ORCID</a></li>
+            <li><span class="muted">Location:</span> Your City, Country</li>
+            <li><span class="muted">Affiliation:</span> [YOUR_INSTITUTION]</li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <img src="assets/profile.jpg" alt="Portrait of [YOUR_NAME]" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p>
+          I am [YOUR_NAME], a [YOUR_TITLE] at [YOUR_INSTITUTION]. My work focuses on
+          short areas here (e.g., machine learning, systems, HCI). I value clear thinking,
+          reproducible results, and building tools that help people do meaningful work.
+        </p>
+        <p>
+          Previously, I … (add a line or two of relevant background). Currently, I’m exploring …
+          (list current focus areas or themes). Outside of work, I enjoy … (brief personal note).
+        </p>
+      </div>
+    </section>
+
+    <!-- News / Recent Updates -->
+    <section id="news" class="section alt">
+      <div class="container narrow">
+        <h2>News & Updates</h2>
+        <ul class="timeline">
+          <!-- Replace with your updates; keep <time datetime> for accessibility -->
+          <li>
+            <time datetime="2026-03">Mar 2026</time>
+            <span>Paper accepted at [Venue].</span>
+          </li>
+          <li>
+            <time datetime="2026-01">Jan 2026</time>
+            <span>Started as [Role] at [YOUR_INSTITUTION].</span>
+          </li>
+          <li>
+            <time datetime="2025-11">Nov 2025</time>
+            <span>Released code for our project on GitHub.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications or Projects -->
+    <section id="publications" class="section">
+      <div class="container">
+        <h2>Selected Publications & Projects</h2>
+
+        <div class="cards">
+          <!-- Card example: copy and customize -->
+          <article class="card">
+            <h3 class="card-title">Project or Paper Title</h3>
+            <p class="card-meta">First Author, <strong>[YOUR_NAME]</strong>, Coauthor — Venue/Context, 2026</p>
+            <p class="card-text">One–two sentence description highlighting contribution or outcome.</p>
+            <div class="card-links">
+              <a href="#" class="chip">PDF</a>
+              <a href="#" class="chip">Code</a>
+              <a href="#" class="chip">Demo</a>
+              <a href="#" class="chip">Slides</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Another Work</h3>
+            <p class="card-meta">[Authors] — Company/Conference, 2025</p>
+            <p class="card-text">Brief summary of the problem and your approach or results.</p>
+            <div class="card-links">
+              <a href="#" class="chip">Article</a>
+              <a href="#" class="chip">Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching / Talks / Experience -->
+    <section id="teaching" class="section alt">
+      <div class="container narrow">
+        <h2>Teaching, Talks, & Experience</h2>
+        <ul class="list">
+          <li>
+            <strong>Course/Role</strong> — Institution (Term/Year)
+            <div class="muted">Brief note on responsibilities or topics.</div>
+          </li>
+          <li>
+            <strong>Invited Talk</strong> — Event (Year)
+            <div class="muted">Talk title or short description.</div>
+          </li>
+          <li>
+            <strong>Industry Role</strong> — Company (Years)
+            <div class="muted">One–two lines on scope and impact.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="section">
+      <div class="container narrow">
+        <h2>CV</h2>
+        <p>
+          Download a complete CV with publications and experience details.
+        </p>
+        <p>
+          <a class="btn primary" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+        </p>
+        <details>
+          <summary>Optional highlights (expand)</summary>
+          <ul class="list">
+            <li>Research areas: …</li>
+            <li>Selected awards: …</li>
+            <li>Service: PC/Reviewer for …</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <ul class="contact">
+          <li><strong>Email:</strong> <a href="mailto:[YOUR_EMAIL]">[YOUR_EMAIL]</a></li>
+          <li><strong>LinkedIn:</strong> <a href="[YOUR_LINKEDIN]" target="_blank" rel="noopener">[YOUR_LINKEDIN]</a></li>
+          <li><strong>GitHub:</strong> <a href="[YOUR_GITHUB]" target="_blank" rel="noopener">[YOUR_GITHUB]</a></li>
+          <li><strong>Google Scholar:</strong> <a href="[YOUR_GOOGLE_SCHOLAR]" target="_blank" rel="noopener">[YOUR_GOOGLE_SCHOLAR]</a></li>
+          <li><strong>ORCID:</strong> <a href="[YOUR_ORCID]" target="_blank" rel="noopener">[YOUR_ORCID]</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        © <span id="year"></span> [YOUR_NAME]
+      </div>
+      <div class="muted small">Built with semantic HTML & CSS. Deployed on GitHub Pages.</div>
+    </div>
+  </footer>
+</body>
+</html>
