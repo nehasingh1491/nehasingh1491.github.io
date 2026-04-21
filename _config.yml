@@ -1,0 +1,80 @@
+title: "[YOUR_NAME]"
+name: "[YOUR_NAME]"
+description: "[YOUR_TITLE] at [YOUR_INSTITUTION] — [YOUR_BIO]"
+url: "" # e.g. https://username.github.io
+baseurl: "" # e.g. /repo-name when publishing to a project site
+
+# Theme
+remote_theme: "mmistakes/minimal-mistakes@4.28.0"
+minimal_mistakes_skin: default
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+navigation: main
+
+# GitHub Pages-compatible plugins (for remote_theme and SEO, feeds, sitemap)
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Exclude legacy static files (old site) from the build artifact
+exclude:
+  - index.html
+  - script.js
+  - style.css
+  - src
+  - Profile_website.iml
+  - assets/README.md
+
+# Author profile (Minimal Mistakes sidebar)
+author:
+  name: "[YOUR_NAME]"
+  avatar: "/assets/images/profile.jpg" # assumed provided
+  bio: "[YOUR_BIO]"
+  location: "[YOUR_INSTITUTION]"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:[YOUR_EMAIL]"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/[YOUR_GITHUB]"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/[YOUR_LINKEDIN]"
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=[YOUR_GOOGLE_SCHOLAR]"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/[YOUR_ORCID]"
+
+# Site-wide defaults
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      header:
+        nav: "main"
+
+collections:
+  pages:
+    output: true
+
+# Footer
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/[YOUR_GITHUB]"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/[YOUR_LINKEDIN]"
